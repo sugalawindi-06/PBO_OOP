@@ -91,13 +91,13 @@ if __name__ == "__main__":
     except ValueError as e:
         print("Error:", e)
 
-    perusahaan = Company("PT Maju Jaya")
-    perusahaan.add_employee(Employee("Andi", 5000000))
-    perusahaan.add_employee(Employee("Budi", 6000000))
+    perusahaan = Company("PT Delta")
+    perusahaan.add_employee(Employee("Jessica", 8000000))
+    perusahaan.add_employee(Employee("Christian", 4000000))
     perusahaan.show_payroll()
 
     try:
-        perusahaan.add_employee("Citra")  
+        perusahaan.add_employee("Rebecca")  
     except TypeError as e:
         print("Error:", e)
 
